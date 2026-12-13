@@ -14,16 +14,12 @@
   <main>
     <section>
       <h2>Tareas del sprint en PHP</h2>
-      <ul>
-        <li>Configurar conexión PDO con MySQL <span class="badge-prioridad">alta</span></li>
-        <li>Validar formulario de login con sesiones ($_SESSION) <span class="badge-prioridad">alta</span></li>
-        <li>Refactorizar rutas y controladores del módulo de usuarios <span class="badge-prioridad">media</span></li>
-      </ul>
+      <ul id="lista-tareas"></ul>
     </section>
 
     <section>
       <h2>Nueva tarea de desarrollo</h2>
-      <form>
+      <form id="form-tarea">
         <label for="titulo">Título de la tarea o endpoint</label>
         <input type="text" id="titulo" placeholder="Ej. Crear API REST para productos en PHP" required maxlength="80">
 
@@ -39,6 +35,7 @@
 
         <button type="submit">Registrar tarea PHP</button>
       </form>
+      <p id="aviso"></p>
     </section>
   </main>
 

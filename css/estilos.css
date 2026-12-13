@@ -159,3 +159,48 @@ button:focus {
     font-size: 2.25rem;
   }
 }
+/* 7. Estilos dinámicos del Módulo 4 */
+.tarea {
+  transition: opacity 0.2s ease;
+}
+
+.hecha {
+  text-decoration: line-through;
+  opacity: 0.65;
+  background-color: #f1f5f9;
+}
+/* 8. Estilos de botones de acción y aviso de validación (Módulo 5) */
+.acciones-tarea {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+button.completar,
+button.borrar {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+button.completar {
+  background-color: #15803d;
+}
+
+button.completar:hover {
+  background-color: #166534;
+}
+
+button.borrar {
+  background-color: #b91c1c;
+}
+
+button.borrar:hover {
+  background-color: #991b1b;
+}
+
+#aviso {
+  color: #b91c1c;
+  font-weight: 600;
+  margin-top: 0.75rem;
+  min-height: 1.5rem;
+}
